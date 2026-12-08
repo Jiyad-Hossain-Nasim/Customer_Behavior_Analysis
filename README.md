@@ -105,7 +105,7 @@ Key findings may include:
 
 ## 👨‍💻 Author
 
-**Jihad Hossain Nasim**
+**Jiyad Hossain Nasim**
 
 Aspiring Data Scientist | Python & SQL | Data Analysis | Power BI | Machine Learning
 
