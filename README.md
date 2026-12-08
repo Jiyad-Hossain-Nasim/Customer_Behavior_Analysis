@@ -22,7 +22,7 @@ Using Python and its data analysis libraries, this project explores customer dat
 - **NumPy** – Numerical computing
 - **Power BI**
 - **PostgreSql**
-- **Jupyter Notebook** – Interactive analysis environment
+- **Google Colab & VS Code** – Interactive analysis environment
 
 ## 🔍 Project Workflow
 
